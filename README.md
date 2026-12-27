@@ -67,23 +67,21 @@ cd AI-Doctor
 ### 2. Create a Virtual Environment
 
 ```bash
-uv venv
+python -m venv venv
 ```
 
-### 3. Activate the Environment
+### 3. Activate the Virtual Environment
 
 For Windows PowerShell:
 
 ```powershell
-.venv\Scripts\Activate.ps1
+venv\Scripts\Activate.ps1
 ```
 
 ### 4. Install Dependencies
 
-Install the required packages:
-
 ```bash
-uv add gradio groq deepgram-sdk python-dotenv pillow
+pip install gradio groq deepgram-sdk python-dotenv pillow
 ```
 
 ### 5. Configure API Keys
@@ -96,14 +94,16 @@ DEEPGRAM_API_KEY=your_deepgram_api_key
 GROQ_MODEL=your_supported_vision_model
 ```
 
-Replace the placeholder values with your actual API keys and a currently supported Groq vision model.
+Replace the placeholder values with your actual API keys and a supported Groq vision model.
 
 **Important:** Never upload your `.env` file or expose your API keys on GitHub.
 
 ### 6. Run the Application
 
+Open the project in Visual Studio Code, activate your virtual environment, and run:
+
 ```bash
-uv run python main.py
+python main.py
 ```
 
 Open the local Gradio URL displayed in your terminal, usually:
